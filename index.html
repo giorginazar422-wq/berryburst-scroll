@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20020b">
+<meta name="description" content="Follow the raspberry from the bramble to the glass.">
+<title>BerryBurst — Wild by nature</title>
+<link rel="preload" as="image" href="assets/home-phone.webp" media="(max-width: 740px)">
+<link rel="preload" as="image" href="assets/home.webp" media="(min-width: 741px)">
+<link rel="stylesheet" href="style.css?v=6">
+<script src="cinema.js?v=7" defer></script>
+</head>
+<body>
+<a href="#home" class="skip">Skip to the story</a>
+<header class="header">
+  <a class="brand" href="#home" aria-label="BerryBurst home">Berry<span>Burst</span><i>.</i></a>
+  <nav aria-label="Chapters">
+    <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#recipes">Recipes</a><a href="#blog">Blog</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="story-progress" aria-hidden="true"></div>
+</header>
+<main>
+  <section id="home" class="chapter hero" data-scene="home" aria-labelledby="home-title">
+    <div class="stage">
+      <div class="screen" style="--poster:url('assets/home.webp')">
+
+      </div>
+      <div class="copy">
+
+        <h1 id="home-title">Wild by<br><em>nature.</em></h1>
+
+        <div class="actions"><a class="button" href="#products">Explore flavors</a><a class="button outline" href="#about">Our story</a></div>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="chapter alternate" data-scene="about" aria-labelledby="about-title">
+    <div class="stage">
+      <div class="screen" style="--poster:url('assets/about.webp')"></div>
+      <div class="copy"><h2 id="about-title">The raspberry<br><em>trail.</em></h2></div>
+    </div>
+  </section>
+  <section id="products" class="chapter" data-scene="products" aria-labelledby="products-title">
+    <div class="stage">
+      <div class="screen" style="--poster:url('assets/products.webp')"></div>
+      <div class="copy"><h2 id="products-title">Pick your<br><em>fizz.</em></h2>
+        <div class="flavors" aria-label="Flavors"><button type="button" data-dialog="mint">Raspberry Mint</button><button type="button" data-dialog="lime">Blackberry Lime</button><button type="button" data-dialog="lemon">Raspberry Lemon</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="recipes" class="chapter" data-scene="recipes" aria-labelledby="recipes-title">
+    <div class="stage">
+      <div class="screen" style="--poster:url('assets/recipes.webp')"></div>
+      <div class="copy"><h2 id="recipes-title">Raspberry<br><em>fizz.</em></h2><button type="button" class="button" data-dialog="recipe">View recipe</button></div>
+    </div>
+  </section>
+  <section id="blog" class="chapter" data-scene="blog" aria-labelledby="blog-title">
+    <div class="stage">
+      <div class="screen" style="--poster:url('assets/blog.webp')"></div>
+      <div class="copy"><h2 id="blog-title">Field<br><em>notes.</em></h2>
+        <div class="flavors"><button type="button" data-dialog="harvest">The first harvest</button><button type="button" data-dialog="ice">A better fizz</button><button type="button" data-dialog="pickup">Down the raspberry trail</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="chapter alternate" data-scene="contact" aria-labelledby="contact-title">
+    <div class="stage">
+      <div class="screen" style="--poster:url('assets/contact.webp')"></div>
+      <div class="copy"><h2 id="contact-title">Say<br><em>hello.</em></h2><button type="button" class="button" data-dialog="message">Write a message</button></div>
+    </div>
+  </section>
+</main>
+<footer><a class="brand" href="#home">Berry<span>Burst</span><i>.</i></a><a href="#home">Back to top</a></footer>
+
+<dialog id="details" aria-labelledby="detail-title">
+  <div class="dialog-heading"><h2 id="detail-title"></h2><form method="dialog"><button class="close" aria-label="Close">×</button></form></div><div id="detail-body"></div>
+</dialog>
+<template id="mint"><p>Bright raspberry with a cool mint finish. Pour over crushed ice and tuck a mint sprig against the glass.</p></template>
+<template id="lime"><p>Dark blackberry with a sharp twist of lime. Serve chilled with a thin wheel of lime.</p></template>
+<template id="lemon"><p>Tart raspberry and sunny lemon. Serve in a tall glass with a lemon peel and plenty of ice.</p></template>
+<template id="recipe"><p>For one glass, use 6 raspberries, half a lime, 4 mint leaves, ice and 150 ml sparkling water.</p><ol><li>Gently crush the raspberries with lime juice and mint.</li><li>Add ice and pour in the sparkling water.</li><li>Stir once and finish with raspberries and fresh mint.</li></ol></template>
+<template id="harvest"><p>Ripe raspberries slip free with a gentle tug. Pick them into a shallow basket so the berries at the bottom stay whole.</p></template>
+<template id="ice"><p>Chill the glass and sparkling water beforehand. Pour the water just before serving, then stir gently so the drink keeps its fizz.</p></template>
+<template id="pickup"><p>Our miniature red pickup carries wooden berry crates and a robotic picking arm. Follow its route from the bramble to the pine road in About.</p></template>
+<template id="message"><p>This is a demo form. Messages stay on this page.</p><form id="contact-form"><label>Name<input name="name" autocomplete="name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Message<textarea name="message" rows="3" required></textarea></label><button class="button">Preview message</button><p role="status"></p></form></template>
+</body>
+</html>
